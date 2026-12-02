@@ -1,0 +1,90 @@
+{
+  "provenance": "Five authorized synthetic model responses captured on 2026-10-22 using stable evidence references; no credentials or production records. Offline replay only.",
+  "cases": [
+    {
+      "id": "morning-report",
+      "existingProfile": "自述记忆力减退、精力不集中。\n希望接受中医调理。",
+      "data": {
+        "locale": "zh-CN",
+        "userStatements": [
+          "偶尔梦遗，早上很虚，怎么办？"
+        ],
+        "conversationContext": [
+          {
+            "role": "user",
+            "content": "房事频繁，腰酸膝软，记忆力减退"
+          },
+          {
+            "role": "assistant",
+            "content": "是否还有其他不适？"
+          }
+        ]
+      },
+      "response": "{\"updates\":[{\"summary\":\"自述偶尔梦遗。\",\"quotes\":[\"user:0:clause:0\"],\"replaces\":[]},{\"summary\":\"自述早上感觉很虚。\",\"quotes\":[\"user:0:clause:1\"],\"replaces\":[]}]}",
+      "expectedProfile": "自述记忆力减退、精力不集中。\n希望接受中医调理。\n自述偶尔梦遗。\n自述早上感觉很虚。"
+    },
+    {
+      "id": "followup-no-new-facts",
+      "existingProfile": "自述记忆力减退、精力不集中。\n自述偶尔梦遗，早晨乏力。",
+      "data": {
+        "locale": "zh-CN",
+        "userStatements": [
+          "怎么调理，有什么方案"
+        ],
+        "conversationContext": [
+          {
+            "role": "user",
+            "content": "房事频繁，腰酸膝软，记忆力减退"
+          },
+          {
+            "role": "assistant",
+            "content": "先了解不同调理思路。"
+          }
+        ],
+        "answerContext": "可以了解不同方剂的传统适用表现，不是已确诊或已服药。"
+      },
+      "response": "{\"updates\":[]}",
+      "expectedProfile": "自述记忆力减退、精力不集中。\n自述偶尔梦遗，早晨乏力。"
+    },
+    {
+      "id": "manual-add-remove",
+      "existingProfile": "自述房事频繁。\n自述腰膝酸软。\n自述记忆力下降。",
+      "data": {
+        "locale": "zh-CN",
+        "userStatements": [],
+        "instruction": "删除房事频繁的描述，保留其他情况；补充：我对花生过敏。"
+      },
+      "response": "{\"updates\":[{\"summary\":\"\",\"quotes\":[\"instruction:0\"],\"replaces\":[\"profile:0\"]},{\"summary\":\"对花生过敏。\",\"quotes\":[\"instruction:0\"],\"replaces\":[]}]}",
+      "expectedProfile": "自述腰膝酸软。\n自述记忆力下降。\n对花生过敏。"
+    },
+    {
+      "id": "brief-contextual-answer",
+      "existingProfile": "自述偶尔梦遗，早晨乏力。",
+      "data": {
+        "locale": "zh-CN",
+        "userStatements": [
+          "一个月两次，起床后半小时缓解"
+        ],
+        "conversationContext": [
+          {
+            "role": "assistant",
+            "content": "近一个月梦遗几次？早晨虚弱多久，休息后会缓解吗？"
+          }
+        ]
+      },
+      "response": "{\"updates\":[{\"summary\":\"偶尔梦遗，约每月两次；早晨乏力，起床后约半小时缓解。\",\"quotes\":[\"user:0:clause:0\",\"user:0:clause:1\",\"profile:0\"],\"replaces\":[\"profile:0\"]}]}",
+      "expectedProfile": "偶尔梦遗，约每月两次；早晨乏力，起床后约半小时缓解。"
+    },
+    {
+      "id": "english-correction",
+      "existingProfile": "Reports headaches for three days.\nReports working night shifts.",
+      "data": {
+        "locale": "en-US",
+        "userStatements": [],
+        "instruction": "My headaches have gone away. Replace the earlier headache detail; keep my night shifts and add my peanut allergy."
+      },
+      "response": "{\"updates\":[{\"summary\":\"Headaches have resolved.\",\"quotes\":[\"instruction:0\",\"profile:0\"],\"replaces\":[\"profile:0\"]},{\"summary\":\"Has a peanut allergy.\",\"quotes\":[\"instruction:0\"],\"replaces\":[]}]}",
+      "expectedProfile": "Headaches have resolved.\nReports working night shifts.\nHas a peanut allergy."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+	<head>
+        <script type="module">
+            if (import.meta.env.DEV) {
+                localStorage.setItem('wellness_development_api', import.meta.env.VITE_WELLNESS_API_BASE || 'http://127.0.0.1:18185/api/v1');
+                localStorage.setItem('shunhe_learning_video_base_v1', import.meta.env.VITE_WELLNESS_VIDEO_BASE || 'http://127.0.0.1:18186');
+            }
+        </script>
+		<meta charset="UTF-8" />
+		<link rel="icon" type="image/png" href="./static/web/app-icon.png" />
+		<script>
+			var coverSupport = 'CSS' in window && typeof CSS.supports === 'function' && (CSS.supports('top: env(a)') ||
+				CSS.supports('top: constant(a)'))
+			document.write(
+				'<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0' +
+				(coverSupport ? ', viewport-fit=cover' : '') + '" />')
+		</script>
+		<title></title>
+		<!--preload-links-->
+		<!--app-context-->
+	</head>
+	<body>
+		<div id="app"><!--app-html--></div>
+		<script type="module" src="/main.js"></script>
+	</body>
+</html>

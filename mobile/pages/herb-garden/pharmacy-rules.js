@@ -1,0 +1,212 @@
+export const PHARMACY_RULES = {
+  "revision": 5,
+  "mode": "typed-areas",
+  "feePerUnit": 2,
+  "materials": [
+    {
+      "id": "timber",
+      "name": "松木",
+      "price": 8,
+      "unlock": 1,
+      "description": "用于药坊梁柱与加工台扩建。"
+    },
+    {
+      "id": "stone",
+      "name": "青石",
+      "price": 12,
+      "unlock": 1,
+      "description": "用于药坊地基与加工区域铺设。"
+    },
+    {
+      "id": "brick",
+      "name": "青砖",
+      "price": 18,
+      "unlock": 1,
+      "description": "用于药坊墙体与扩建隔间。"
+    },
+    {
+      "id": "iron",
+      "name": "铁件",
+      "price": 28,
+      "unlock": 1,
+      "description": "用于药坊设备连接与加固。"
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "areas": 2,
+      "cost": {},
+      "materialAreas": 1,
+      "medicineAreas": 1
+    },
+    {
+      "level": 2,
+      "areas": 3,
+      "cost": {
+        "timber": 6,
+        "stone": 4
+      },
+      "materialAreas": 2,
+      "medicineAreas": 1
+    },
+    {
+      "level": 3,
+      "areas": 4,
+      "cost": {
+        "timber": 12,
+        "stone": 10,
+        "brick": 4
+      },
+      "materialAreas": 2,
+      "medicineAreas": 2
+    },
+    {
+      "level": 4,
+      "areas": 6,
+      "cost": {
+        "timber": 20,
+        "stone": 18,
+        "brick": 12,
+        "iron": 4
+      },
+      "materialAreas": 3,
+      "medicineAreas": 3
+    },
+    {
+      "level": 5,
+      "areas": 8,
+      "cost": {
+        "timber": 32,
+        "stone": 28,
+        "brick": 24,
+        "iron": 12
+      },
+      "materialAreas": 4,
+      "medicineAreas": 4
+    }
+  ],
+  "limits": {
+    "mint_leaf": 120,
+    "chrysanthemum": 100,
+    "hawthorn_slice": 90,
+    "roasted_licorice": 80,
+    "astragalus_slice": 90,
+    "yupingfeng": 60,
+    "shengmai": 50,
+    "sijunzi": 40,
+    "case_xiangsha": 30,
+    "case_lianli": 30,
+    "case_qiyin": 30,
+    "bohe": 120,
+    "zisuye": 120,
+    "juhua": 120,
+    "shanzha": 120,
+    "gouqi": 120,
+    "gancao": 120,
+    "huangqi": 120,
+    "baizhu": 120,
+    "fuling": 120,
+    "fangfeng": 120,
+    "maidong": 120,
+    "wuweizi": 120,
+    "renshen": 120,
+    "dihuang": 120,
+    "biandou": 120,
+    "chenpi": 120,
+    "suanzaoren": 120,
+    "dangshen": 120,
+    "danggui": 120,
+    "baishao": 120,
+    "maiya": 120,
+    "jineijin": 120,
+    "foshou": 120,
+    "sharen": 120,
+    "guizhi": 120,
+    "jinyinhua": 120,
+    "lugen": 120,
+    "yiyiren": 120,
+    "zexie": 120,
+    "jiegeng": 120,
+    "zhebeimu": 120,
+    "ziwan": 120,
+    "baiziren": 120,
+    "shouwuteng": 120,
+    "danshen": 120,
+    "chuanxiong": 120,
+    "yimucao": 120,
+    "ganjiang": 120,
+    "rougui": 120,
+    "gaoliangjiang": 120,
+    "lianzi": 120,
+    "qianshi": 120,
+    "prepared_muxiang": 120,
+    "prepared_banxia": 120,
+    "prepared_houpo": 120,
+    "prepared_cangzhu": 120,
+    "prepared_huoxiang": 120,
+    "prepared_haipiaoxiao": 120,
+    "prepared_paojiang": 120,
+    "prepared_huanglian": 120,
+    "prepared_biandou": 120,
+    "prepared_shashen": 120,
+    "prepared_shihu": 120,
+    "prepared_yuzhu": 120,
+    "prepared_huangjing": 120,
+    "prepared_tianhuafen": 120,
+    "prepared_xiangfu": 120,
+    "prepared_sanqi": 120,
+    "prepared_chaihu": 120,
+    "prepared_zhiqiao": 120,
+    "prepared_yuanzhi": 120,
+    "prepared_shanyao": 120,
+    "prepared_zhishi": 120,
+    "prepared_zhuru": 120,
+    "prepared_nvzhenzi": 120,
+    "prepared_hanliancao": 120,
+    "prepared_guya": 120,
+    "prepared_hehuanpi": 120,
+    "prepared_shengjiang": 120,
+    "prepared_hongzao": 120,
+    "prepared_qiaomaihuafen": 120,
+    "prepared_shanzhuyu": 120,
+    "prepared_gouteng": 120,
+    "prepared_tianma": 120,
+    "prepared_shengma": 120,
+    "prepared_difuzi": 120,
+    "prepared_baixianpi": 120,
+    "prepared_kushen": 120,
+    "prepared_tufuling": 120,
+    "prepared_xiaohuixiang": 120,
+    "prepared_puhuang": 120,
+    "prepared_wulingzhi": 120,
+    "prepared_wuyao": 120,
+    "prepared_aiye": 120,
+    "prepared_chaoshanyao": 120,
+    "prepared_chaobaizhu": 120,
+    "prepared_fabanxia": 120,
+    "case_xiaoyao": 30,
+    "case_wendan": 30,
+    "case_wenjing": 30,
+    "case_guipi": 30,
+    "case_buzhong": 30,
+    "prepared_huashi": 120,
+    "prepared_quanxie": 120,
+    "prepared_haima": 120,
+    "prepared_lubian": 120
+  },
+  "placement": "selected-slot",
+  "maxMaterialAreas": 4,
+  "maxMedicineAreas": 4,
+  "retiredLevels": {
+    "6": {
+      "level": 5,
+      "refund": {
+        "timber": 48,
+        "stone": 42,
+        "brick": 40,
+        "iron": 24
+      }
+    }
+  }
+}

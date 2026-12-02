@@ -1,0 +1,18 @@
+PODS:
+  - uniapp/Core (5.25.0)
+  - uniapp/File (5.25.0)
+
+DEPENDENCIES:
+  - uniapp/Core (from `..`)
+  - uniapp/File (from `..`)
+
+EXTERNAL SOURCES:
+  uniapp:
+    :path: ".."
+
+SPEC CHECKSUMS:
+  uniapp: 74def9137351c494cbddef0f3ce1960bc9eec2bd
+
+PODFILE CHECKSUM: b74ce358b875cf44f21ef44c33d823aeeb43d148
+
+COCOAPODS: 1.17.0

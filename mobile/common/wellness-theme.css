@@ -1,0 +1,20 @@
+/* Shared 3.0 foundations. Garden artwork and game controls own their styles. */
+page { --wellness-bg:#f7f8f3; --wellness-ink:#203b31; --wellness-muted:#738076; --wellness-primary:#204f3e; --wellness-accent:#dce8df; --wellness-line:#e1e7de; background:#f7f8f3; color:#203b31; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif; }
+button,input,textarea { font-family:inherit; }
+button::after { border:0; }
+.wellness-page button[disabled] { opacity:.58; }
+.heritage-title { font-family:inherit; letter-spacing:0; }
+.wellness-kicker { display:block; font-size:10px; font-weight:700; letter-spacing:1.8px; line-height:1.5; }
+.wellness-heading { display:block; font-size:29px; line-height:1.3; font-weight:750; letter-spacing:-.6px; color:#203b31; }
+.wellness-section-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; margin:24px 0 12px; }
+.wellness-section-title { font-size:19px; line-height:1.4; font-weight:700; color:#203b31; }
+/* #ifdef H5 */
+.uni-page-head { color:#203b31; }
+.uni-tabbar { box-shadow:0 -1px 0 #e6ebe2; }
+.uni-tabbar__item { padding-top:5px; box-sizing:border-box; }
+.uni-tabbar__label { font-size:11px; line-height:18px; }
+.uni-modal__bd { word-break:normal; overflow-wrap:break-word; }
+.uni-modal__btn_primary { color:#204f3e !important; }
+button:focus-visible { outline:2px solid #64805a; outline-offset:3px; }
+/* #endif */
+@media (prefers-reduced-motion:reduce) { .wellness-page .history-slot { transition:none; animation:none; } }

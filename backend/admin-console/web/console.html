@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>顺和知养 · 管理后台</title>
+  <link rel="stylesheet" href="/api/v1/admin/console/style.css">
+  <script type="module" src="/api/v1/admin/console/app.js"></script>
+</head>
+<body>
+  <section id="login-view" class="login-view">
+    <form id="login-form" class="login-card">
+      <span class="brand-mark" aria-hidden="true">和</span>
+      <p class="eyebrow">顺和知养 · 管理后台</p>
+      <h1>登录工作台</h1>
+      <p class="muted">处理客服会话，管理用户资料。</p>
+      <label>管理员用户名<input id="username" autocomplete="username" required maxlength="64"></label>
+      <label>密码<input id="password" type="password" autocomplete="current-password" required maxlength="1024"></label>
+      <button id="login-button" class="primary">登录</button>
+      <button id="session-retry" type="button" hidden>重试恢复登录</button>
+      <button id="logout-retry" type="button" hidden>重试退出登录</button>
+      <p id="login-error" class="error" role="alert"></p>
+      <small class="muted">登录状态保留 7 天，刷新页面会自动恢复；公用设备使用后请退出登录。</small>
+    </form>
+  </section>
+  <main id="workspace" hidden>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">和</span><div><strong>顺和知养</strong><small>管理后台</small></div></div>
+      <div class="top-actions"><span id="operator" class="operator"></span><button id="theme-toggle" aria-label="切换浅色模式">浅色模式</button><button id="startup-open">打开说明</button><button id="logout" class="danger-button">退出登录</button></div>
+    </header>
+    <div class="app-frame">
+      <nav class="module-nav" aria-label="后台模块">
+        <span class="nav-caption">工作空间</span>
+        <button id="nav-support" class="module-link" aria-current="page"><span aria-hidden="true">◧</span><span>客服工作台<small>消息与一对一联系</small></span></button>
+        <button id="nav-users" class="module-link"><span aria-hidden="true">◫</span><span>用户管理<small>资料与账号状态</small></span></button>
+        <div class="nav-footer"><span class="status-dot" aria-hidden="true"></span>后台控制台 <span class="version">1.5.0</span></div>
+      </nav>
+      <div class="main-content">
+        <div id="global-error" class="global-error" role="status" hidden></div>
+        <section id="support-section" class="module-section">
+          <div class="section-heading"><div><p class="eyebrow">CUSTOMER SUPPORT</p><h1>客服工作台</h1><p class="muted">选择用户，查看消息或主动发起联系。</p></div><button id="settings-open">客服设置</button></div>
+          <div class="work-toolbar"><button id="sidebar-toggle" aria-expanded="true" aria-controls="user-sidebar">收起会话列表</button><span id="support-list-count" class="muted"></span></div>
+          <div id="support-layout" class="support-layout" data-collapsed="false">
+            <aside id="user-sidebar" class="user-sidebar">
+              <div class="sidebar-heading"><h2>会话与用户</h2><button id="users-refresh" class="text-button">刷新</button></div>
+              <label class="search-label"><span class="sr-only">搜索会话或用户</span><input id="search" type="search" placeholder="搜索昵称、账号、电话" maxlength="80"></label>
+              <p class="sidebar-hint">有未读消息的用户优先显示</p>
+              <div id="users" class="user-list" aria-label="客服用户列表"></div>
+              <button id="users-more" class="more-button" hidden>加载更多</button>
+            </aside>
+            <button id="list-scrim" class="list-scrim" aria-label="收起会话列表" hidden></button>
+            <div class="conversation-space">
+              <section id="empty-selection" class="empty-selection"><span class="empty-symbol" aria-hidden="true">◧</span><h2>选择一位用户</h2><p class="muted">在会话列表中选择用户，即可开始对话。</p><button id="empty-pick">展开会话列表</button></section>
+              <section id="chat-workspace" class="chat-panel" aria-label="客服会话" hidden>
+                <div class="chat-heading"><div><h2 id="chat-name"></h2><p id="chat-meta" class="muted"></p></div><button id="chat-view-user">查看用户资料 →</button></div>
+                <div class="chat-subheading"><span>客服会话</span><span id="connection-state" class="connection-state">连接中</span></div>
+                <button id="messages-more" class="text-button history-button" hidden>查看更早的消息</button>
+                <div id="messages" class="messages" role="log" aria-live="polite"></div>
+                <form id="message-form" class="composer"><label class="sr-only" for="message-text">回复内容</label><textarea id="message-text" rows="3" maxlength="2000" placeholder="输入消息…"></textarea><div class="composer-bottom"><span id="send-status" class="muted" role="status">消息会保留在双方的客服会话中</span><button id="message-send" class="primary">发送消息</button></div></form>
+              </section>
+            </div>
+          </div>
+        </section>
+        <section id="users-section" class="module-section" hidden>
+          <div class="section-heading"><div><p class="eyebrow">USER MANAGEMENT</p><h1>用户管理</h1><p class="muted">查看用户资料、五运六气、健康画像，维护联系信息与账号。</p></div><button id="audit-open">操作记录</button></div>
+          <div class="work-toolbar"><span id="manage-count" class="muted"></span></div>
+          <div id="manage-layout" class="manage-layout">
+            <section id="manage-list-panel" class="manage-list-panel" tabindex="-1" aria-label="用户列表">
+              <div class="manage-tools"><label class="search-label"><span class="sr-only">搜索用户资料</span><input id="manage-search" type="search" placeholder="搜索昵称、账号、电话" maxlength="80"></label><button id="manage-refresh">刷新</button></div>
+              <div id="manage-table-scroll" class="table-scroll"><table class="user-table"><thead><tr><th>用户</th><th>联系电话</th><th>状态</th><th>操作</th></tr></thead><tbody id="manage-users"></tbody></table></div>
+              <p id="manage-empty" class="table-empty" hidden>没有找到符合条件的用户。</p>
+              <button id="manage-more" class="more-button" hidden>加载更多用户</button>
+            </section>
+            <section id="user-detail-empty" class="detail-empty"><h2>用户资料</h2><p class="muted">从用户列表中选择「查看资料」。</p></section>
+            <section id="user-workspace" class="user-workspace" aria-labelledby="selected-name" hidden>
+              <div class="detail-heading"><button id="detail-back" class="detail-back" type="button" hidden>← 返回用户列表</button><div><h2 id="selected-name"></h2><p id="selected-meta" class="muted"></p></div><button id="detail-refresh">刷新资料</button></div>
+              <p id="detail-loading" class="detail-status muted" role="status" hidden>正在读取用户资料…</p>
+              <p id="detail-error" class="detail-status error" role="alert" hidden></p>
+              <div id="detail-content" hidden>
+              <details id="profile-panel" class="profile-panel" open><summary>基本资料 <span class="muted">查看与编辑</span></summary>
+            <form id="profile-form">
+              <div class="avatar-row"><img id="avatar" alt="用户头像" hidden><span id="avatar-placeholder" class="avatar-placeholder">用户</span><div><strong id="profile-account"></strong><small id="created-at" class="muted"></small></div></div>
+              <label>昵称<input id="nickname" maxlength="32"></label>
+              <label>微信授权手机号<input id="bound-phone" readonly placeholder="尚未绑定"></label>
+              <label>联系号码<input id="contact-phone" type="tel" maxlength="40" placeholder="手动补充，不改变微信绑定"></label>
+              <fieldset id="birth-fields"><legend>性别与出生信息</legend>
+                <label>性别<select id="gender"><option value="unspecified">未填写</option><option value="male">男</option><option value="female">女</option></select></label>
+                <label>出生日期<select id="calendar"><option value="">未填写</option><option value="solar">公历</option><option value="lunar">农历</option></select></label>
+                <div class="date-fields"><input id="birth-year" type="number" placeholder="年" min="1900" max="2100" aria-label="出生年"><input id="birth-month" type="number" placeholder="月" min="1" max="12" aria-label="出生月"><input id="birth-day" type="number" placeholder="日" min="1" max="31" aria-label="出生日"></div>
+                <label class="check-label"><input id="birth-leap" type="checkbox">农历闰月</label>
+              </fieldset>
+              <p id="consent-hint" class="field-hint"></p>
+              <label>内部备注<textarea id="note" rows="3" maxlength="2000" placeholder="仅管理员可见"></textarea></label>
+              <button id="profile-save" class="primary">保存资料</button>
+              <p id="profile-status" class="field-hint" role="status"></p>
+            </form>
+            <div class="account-control"><span id="account-state"></span><button id="account-toggle" class="danger-text"></button></div>
+
+              </details>
+              <details id="yunqi-panel" class="profile-panel" open><summary>五运六气 <span class="muted">已保存生日的运气背景</span></summary><div id="yunqi-content" class="saved-health muted">选择用户后读取。</div></details>
+              <details id="health-panel" class="profile-panel" open><summary>健康画像 <span class="muted">已保存内容 · 只读</span></summary><div class="saved-health"><p id="health-state" class="muted" role="status"></p><div id="health-summary" class="health-summary"></div><p id="health-updated" class="muted"></p><button id="health-refresh" type="button">刷新画像与五运六气</button></div></details>
+              <button id="user-contact" class="contact-button">前往客服，联系此用户 →</button>
+              </div>
+            </section>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <dialog id="settings-dialog"><form id="settings-form"><div class="dialog-heading"><h2>客服设置</h2><button type="button" id="settings-close" aria-label="关闭">×</button></div><p class="muted">用户在个人中心和客服页面看到这些信息。</p><label>客服名称<input id="support-name" required maxlength="32"></label><label>客服电话<input id="support-phone" type="tel" maxlength="40" placeholder="留空则不显示电话号码"></label><button class="primary" id="settings-save">保存设置</button><p id="settings-status" role="status"></p></form></dialog>
+  <dialog id="audit-dialog"><div class="dialog-heading"><h2>操作记录</h2><button id="audit-close" aria-label="关闭">×</button></div><p class="muted">仅记录操作和字段名称，不记录消息内容或资料值。</p><div id="audit-events"></div></dialog>
+  <dialog id="startup-dialog"><div class="dialog-heading"><h2>打开管理后台</h2><button id="startup-close" aria-label="关闭">×</button></div><p class="muted">管理页面随问诊服务一起运行，已配置开机启动和异常恢复，无需单独启动。</p><p>直接打开本机地址：</p><pre><code>http://127.0.0.1:18085/api/v1/admin/console</code></pre><p class="muted">双击「打开后台.command」也可打开网页。维护入口为 admin-console/manage.py；status 检查共享服务，restart 会重启问诊和管理后台。</p></dialog>
+</body>
+</html>

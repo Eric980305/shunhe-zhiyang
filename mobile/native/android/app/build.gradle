@@ -1,0 +1,103 @@
+apply plugin: 'com.android.application'
+
+// Signing and DCloud keys belong to the developer environment, never this repo.
+def signingPassword = System.getenv('YIHE_ANDROID_SIGNING_PASSWORD') ?: ''
+def signingStorePath = System.getenv('YIHE_ANDROID_KEYSTORE') ?: ''
+def signingStore = signingStorePath ? file(signingStorePath) : null
+def dcloudAppKey = System.getenv('DCLOUD_APP_KEY') ?: ''
+
+android {
+    compileSdkVersion 35
+    buildToolsVersion '35.0.0'
+    namespace 'site.linkwise.health'
+    defaultConfig {
+        applicationId "site.linkwise.health"
+        minSdkVersion 21
+        targetSdkVersion 33
+        versionCode 265
+        versionName "3.0.45"
+        multiDexEnabled true
+        ndk {
+            abiFilters 'x86', 'armeabi-v7a', 'arm64-v8a'
+        }
+        manifestPlaceholders = [
+                "apk.applicationId": "site.linkwise.health",
+                "dcloudAppKey": dcloudAppKey
+        ]
+        compileOptions {
+            sourceCompatibility JavaVersion.VERSION_1_8
+            targetCompatibility JavaVersion.VERSION_1_8
+        }
+    }
+    signingConfigs {
+        config {
+            keyAlias 'yihezhiyang'
+            keyPassword signingPassword
+            if (signingStore != null) storeFile signingStore
+            storePassword signingPassword
+            v1SigningEnabled true
+            v2SigningEnabled true
+        }
+    }
+    buildTypes {
+        debug {
+            if (signingStore != null) signingConfig signingConfigs.config
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+        release {
+            if (signingStore != null) signingConfig signingConfigs.config
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    lintOptions {
+        checkReleaseBuilds false
+        abortOnError false
+    }
+    //使用uniapp时，需复制下面代码
+    /*代码开始*/
+    aaptOptions {
+        additionalParameters '--auto-add-overlay'
+        //noCompress 'foo', 'bar'
+        ignoreAssetsPattern "!.svn:!.git:.*:!CVS:!thumbs.db:!picasa.ini:!*.scc:*~"
+    }
+    /*代码结束*/
+
+}
+repositories {
+    flatDir {
+        dirs 'libs'
+    }
+}
+dependencies {
+    // Do not import all optional sample SDKs: their manifests silently add permissions.
+    implementation files(
+            'libs/lib.5plus.base-release.aar',
+            'libs/uniapp-v8-release.aar',
+            'libs/media-release.aar',
+            'libs/weex_videoplayer-release.aar',
+            'libs/android-gif-drawable-1.2.29.aar',
+            'libs/oaid_sdk_1.0.25.aar',
+            'libs/install-apk-release.aar',
+            'libs/breakpad-build-release.aar'
+    )
+    /*uniapp所需库-----------------------开始*/
+    implementation 'androidx.recyclerview:recyclerview:1.1.0'
+    implementation "com.facebook.fresco:fresco:3.4.0"
+    implementation "com.facebook.fresco:middleware:3.4.0"
+    implementation "com.facebook.fresco:animated-gif:3.4.0"
+    implementation "com.facebook.fresco:webpsupport:3.4.0"
+    implementation "com.facebook.fresco:animated-webp:3.4.0"
+    /*uniapp所需库-----------------------结束*/
+    // 基座需要，必须添加
+    implementation 'com.github.bumptech.glide:glide:4.9.0'
+    implementation 'com.alibaba:fastjson:1.2.83'
+    implementation 'androidx.webkit:webkit:1.5.0'
+    implementation 'androidx.appcompat:appcompat:1.1.0'
+    implementation 'androidx.localbroadcastmanager:localbroadcastmanager:1.0.0'
+    implementation 'androidx.core:core:1.1.0'
+    implementation "androidx.fragment:fragment:1.1.0"
+
+}

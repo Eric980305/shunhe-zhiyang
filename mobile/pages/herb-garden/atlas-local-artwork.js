@@ -1,0 +1,21 @@
+// Bundled App/H5 counterparts of the same immutable atlas files.
+import image0 from './assets/herb-stages-1-v1.png'
+import image1 from './assets/herb-stages-2-v1.png'
+import image2 from './assets/herb-stages-3-v1.png'
+import image3 from './assets/herb-stages-4-v1.png'
+import image4 from './assets/herb-stages-5-v1.png'
+import image5 from './assets/herb-stages-6-v1.png'
+import image6 from './assets/herb-stages-7-v1.png'
+import image7 from './assets/garden-badges-v2.png'
+import image8 from './assets/garden-prepared-v2.png'
+import image9 from './assets/garden-raw-v2.png'
+import image10 from './assets/garden-medicines-v2.png'
+import image11 from './assets/garden-raw-cases-v3.png'
+import image12 from './assets/garden-prepared-cases-v3.png'
+import image13 from './assets/garden-medicines-cases-v3.png'
+import image14 from './assets/garden-buildings-signed-zh-v3.png'
+import image15 from './assets/garden-rare-sources-v1.png'
+import image16 from './assets/herb-seedlings-supplies-v1.png'
+import englishBuildings from './assets/garden-buildings-signed-en-v3.png'
+export const LOCAL_ATLAS_ARTWORK = {atlasHerbs1:image0,atlasHerbs2:image1,atlasHerbs3:image2,atlasHerbs4:image3,atlasHerbs5:image4,atlasHerbs6:image5,atlasHerbs7:image6,atlasBadges:image7,atlasPrepared:image8,atlasRaw:image9,atlasMedicines:image10,atlasRawCases:image11,atlasPreparedCases:image12,atlasMedicineCases:image13,atlasBuildingSkins:image14,atlasRareSources:image15,atlasSeedlings:image16}
+export const ENGLISH_ATLAS_BUILDINGS = englishBuildings

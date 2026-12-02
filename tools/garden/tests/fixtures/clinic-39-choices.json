@@ -1,0 +1,1562 @@
+[
+ {
+  "id": "baizhu:recognize",
+  "options": [
+   "baizhu",
+   "fuling",
+   "huangqi",
+   "danshen"
+  ],
+  "answer": "baizhu"
+ },
+ {
+  "id": "baizhu:category",
+  "options": [
+   "astringent",
+   "warm",
+   "qi",
+   "flow"
+  ],
+  "answer": "qi"
+ },
+ {
+  "id": "baizhu:apply",
+  "options": [
+   "jiegeng",
+   "chuanxiong",
+   "baizhu",
+   "dangshen"
+  ],
+  "answer": "baizhu"
+ },
+ {
+  "id": "baizhu:caution",
+  "options": [
+   "bohe",
+   "baizhu",
+   "dihuang",
+   "chenpi"
+  ],
+  "answer": "baizhu"
+ },
+ {
+  "id": "huangqi:recognize",
+  "options": [
+   "huangqi",
+   "zhebeimu",
+   "sharen",
+   "foshou"
+  ],
+  "answer": "huangqi"
+ },
+ {
+  "id": "huangqi:category",
+  "options": [
+   "warm",
+   "move",
+   "qi",
+   "astringent"
+  ],
+  "answer": "qi"
+ },
+ {
+  "id": "huangqi:apply",
+  "options": [
+   "huangqi",
+   "yimucao",
+   "suanzaoren",
+   "shouwuteng"
+  ],
+  "answer": "huangqi"
+ },
+ {
+  "id": "huangqi:caution",
+  "options": [
+   "huangqi",
+   "ziwan",
+   "maiya",
+   "ganjiang"
+  ],
+  "answer": "huangqi"
+ },
+ {
+  "id": "gancao:recognize",
+  "options": [
+   "lianzi",
+   "guizhi",
+   "gancao",
+   "rougui"
+  ],
+  "answer": "gancao"
+ },
+ {
+  "id": "gancao:category",
+  "options": [
+   "warm",
+   "qi",
+   "blood",
+   "food"
+  ],
+  "answer": "qi"
+ },
+ {
+  "id": "gancao:apply",
+  "options": [
+   "danggui",
+   "guizhi",
+   "lugen",
+   "gancao"
+  ],
+  "answer": "gancao"
+ },
+ {
+  "id": "gancao:caution",
+  "options": [
+   "yiyiren",
+   "zisuye",
+   "jineijin",
+   "gancao"
+  ],
+  "answer": "gancao"
+ },
+ {
+  "id": "dihuang:recognize",
+  "options": [
+   "baiziren",
+   "dihuang",
+   "lianzi",
+   "jineijin"
+  ],
+  "answer": "dihuang"
+ },
+ {
+  "id": "dihuang:category",
+  "options": [
+   "wind",
+   "blood",
+   "move",
+   "phlegm"
+  ],
+  "answer": "blood"
+ },
+ {
+  "id": "dihuang:apply",
+  "options": [
+   "chenpi",
+   "dihuang",
+   "jinyinhua",
+   "danggui"
+  ],
+  "answer": "dihuang"
+ },
+ {
+  "id": "dihuang:caution",
+  "options": [
+   "zhebeimu",
+   "dihuang",
+   "guizhi",
+   "chenpi"
+  ],
+  "answer": "dihuang"
+ },
+ {
+  "id": "shanzha:recognize",
+  "options": [
+   "shanzha",
+   "yiyiren",
+   "suanzaoren",
+   "juhua"
+  ],
+  "answer": "shanzha"
+ },
+ {
+  "id": "shanzha:category",
+  "options": [
+   "move",
+   "heat",
+   "food",
+   "wind"
+  ],
+  "answer": "food"
+ },
+ {
+  "id": "shanzha:apply",
+  "options": [
+   "shanzha",
+   "danshen",
+   "maiya",
+   "shouwuteng"
+  ],
+  "answer": "shanzha"
+ },
+ {
+  "id": "shanzha:caution",
+  "options": [
+   "guizhi",
+   "shanzha",
+   "chuanxiong",
+   "dihuang"
+  ],
+  "answer": "shanzha"
+ },
+ {
+  "id": "biandou:recognize",
+  "options": [
+   "biandou",
+   "danggui",
+   "dihuang",
+   "jineijin"
+  ],
+  "answer": "biandou"
+ },
+ {
+  "id": "biandou:category",
+  "options": [
+   "qi",
+   "move",
+   "wind",
+   "food"
+  ],
+  "answer": "qi"
+ },
+ {
+  "id": "biandou:apply",
+  "options": [
+   "gaoliangjiang",
+   "chenpi",
+   "biandou",
+   "fuling"
+  ],
+  "answer": "biandou"
+ },
+ {
+  "id": "biandou:caution",
+  "options": [
+   "biandou",
+   "shouwuteng",
+   "gaoliangjiang",
+   "lianzi"
+  ],
+  "answer": "biandou"
+ },
+ {
+  "id": "chenpi:recognize",
+  "options": [
+   "chuanxiong",
+   "chenpi",
+   "dihuang",
+   "foshou"
+  ],
+  "answer": "chenpi"
+ },
+ {
+  "id": "chenpi:category",
+  "options": [
+   "heat",
+   "move",
+   "wind",
+   "qi"
+  ],
+  "answer": "move"
+ },
+ {
+  "id": "chenpi:apply",
+  "options": [
+   "dihuang",
+   "chenpi",
+   "qianshi",
+   "zisuye"
+  ],
+  "answer": "chenpi"
+ },
+ {
+  "id": "chenpi:caution",
+  "options": [
+   "chenpi",
+   "suanzaoren",
+   "jineijin",
+   "rougui"
+  ],
+  "answer": "chenpi"
+ },
+ {
+  "id": "bohe:recognize",
+  "options": [
+   "suanzaoren",
+   "bohe",
+   "baizhu",
+   "jineijin"
+  ],
+  "answer": "bohe"
+ },
+ {
+  "id": "bohe:category",
+  "options": [
+   "blood",
+   "rest",
+   "move",
+   "wind"
+  ],
+  "answer": "wind"
+ },
+ {
+  "id": "bohe:apply",
+  "options": [
+   "bohe",
+   "ganjiang",
+   "jinyinhua",
+   "suanzaoren"
+  ],
+  "answer": "bohe"
+ },
+ {
+  "id": "bohe:caution",
+  "options": [
+   "juhua",
+   "lugen",
+   "bohe",
+   "rougui"
+  ],
+  "answer": "bohe"
+ },
+ {
+  "id": "suanzaoren:recognize",
+  "options": [
+   "biandou",
+   "danggui",
+   "baiziren",
+   "suanzaoren"
+  ],
+  "answer": "suanzaoren"
+ },
+ {
+  "id": "suanzaoren:category",
+  "options": [
+   "wind",
+   "move",
+   "food",
+   "rest"
+  ],
+  "answer": "rest"
+ },
+ {
+  "id": "suanzaoren:apply",
+  "options": [
+   "suanzaoren",
+   "biandou",
+   "yimucao",
+   "rougui"
+  ],
+  "answer": "suanzaoren"
+ },
+ {
+  "id": "suanzaoren:caution",
+  "options": [
+   "suanzaoren",
+   "maiya",
+   "rougui",
+   "yimucao"
+  ],
+  "answer": "suanzaoren"
+ },
+ {
+  "id": "dangshen:recognize",
+  "options": [
+   "yimucao",
+   "dangshen",
+   "lianzi",
+   "danggui"
+  ],
+  "answer": "dangshen"
+ },
+ {
+  "id": "dangshen:category",
+  "options": [
+   "qi",
+   "move",
+   "rest",
+   "food"
+  ],
+  "answer": "qi"
+ },
+ {
+  "id": "dangshen:apply",
+  "options": [
+   "dangshen",
+   "biandou",
+   "lugen",
+   "ziwan"
+  ],
+  "answer": "dangshen"
+ },
+ {
+  "id": "dangshen:caution",
+  "options": [
+   "huangqi",
+   "zexie",
+   "chenpi",
+   "dangshen"
+  ],
+  "answer": "dangshen"
+ },
+ {
+  "id": "danggui:recognize",
+  "options": [
+   "danggui",
+   "huangqi",
+   "qianshi",
+   "lianzi"
+  ],
+  "answer": "danggui"
+ },
+ {
+  "id": "danggui:category",
+  "options": [
+   "qi",
+   "rest",
+   "warm",
+   "blood"
+  ],
+  "answer": "blood"
+ },
+ {
+  "id": "danggui:apply",
+  "options": [
+   "wuweizi",
+   "chenpi",
+   "danggui",
+   "bohe"
+  ],
+  "answer": "danggui"
+ },
+ {
+  "id": "danggui:caution",
+  "options": [
+   "juhua",
+   "danggui",
+   "yiyiren",
+   "rougui"
+  ],
+  "answer": "danggui"
+ },
+ {
+  "id": "baishao:recognize",
+  "options": [
+   "baizhu",
+   "zisuye",
+   "dangshen",
+   "baishao"
+  ],
+  "answer": "baishao"
+ },
+ {
+  "id": "baishao:category",
+  "options": [
+   "damp",
+   "blood",
+   "food",
+   "move"
+  ],
+  "answer": "blood"
+ },
+ {
+  "id": "baishao:apply",
+  "options": [
+   "zisuye",
+   "baishao",
+   "maiya",
+   "chenpi"
+  ],
+  "answer": "baishao"
+ },
+ {
+  "id": "baishao:caution",
+  "options": [
+   "baishao",
+   "fuling",
+   "maidong",
+   "juhua"
+  ],
+  "answer": "baishao"
+ },
+ {
+  "id": "maidong:recognize",
+  "options": [
+   "qianshi",
+   "guizhi",
+   "rougui",
+   "maidong"
+  ],
+  "answer": "maidong"
+ },
+ {
+  "id": "maidong:category",
+  "options": [
+   "move",
+   "damp",
+   "blood",
+   "phlegm"
+  ],
+  "answer": "blood"
+ },
+ {
+  "id": "maidong:apply",
+  "options": [
+   "maidong",
+   "qianshi",
+   "baizhu",
+   "foshou"
+  ],
+  "answer": "maidong"
+ },
+ {
+  "id": "maidong:caution",
+  "options": [
+   "maidong",
+   "sharen",
+   "shanzha",
+   "dangshen"
+  ],
+  "answer": "maidong"
+ },
+ {
+  "id": "maiya:recognize",
+  "options": [
+   "jineijin",
+   "maidong",
+   "dihuang",
+   "maiya"
+  ],
+  "answer": "maiya"
+ },
+ {
+  "id": "maiya:category",
+  "options": [
+   "astringent",
+   "blood",
+   "food",
+   "rest"
+  ],
+  "answer": "food"
+ },
+ {
+  "id": "maiya:apply",
+  "options": [
+   "juhua",
+   "chuanxiong",
+   "maiya",
+   "baiziren"
+  ],
+  "answer": "maiya"
+ },
+ {
+  "id": "maiya:caution",
+  "options": [
+   "maiya",
+   "shanzha",
+   "jinyinhua",
+   "juhua"
+  ],
+  "answer": "maiya"
+ },
+ {
+  "id": "jineijin:recognize",
+  "options": [
+   "fuling",
+   "guizhi",
+   "jineijin",
+   "bohe"
+  ],
+  "answer": "jineijin"
+ },
+ {
+  "id": "jineijin:category",
+  "options": [
+   "move",
+   "phlegm",
+   "warm",
+   "food"
+  ],
+  "answer": "food"
+ },
+ {
+  "id": "jineijin:apply",
+  "options": [
+   "jineijin",
+   "ziwan",
+   "ganjiang",
+   "qianshi"
+  ],
+  "answer": "jineijin"
+ },
+ {
+  "id": "jineijin:caution",
+  "options": [
+   "danshen",
+   "lugen",
+   "maiya",
+   "jineijin"
+  ],
+  "answer": "jineijin"
+ },
+ {
+  "id": "foshou:recognize",
+  "options": [
+   "guizhi",
+   "yiyiren",
+   "foshou",
+   "danggui"
+  ],
+  "answer": "foshou"
+ },
+ {
+  "id": "foshou:category",
+  "options": [
+   "move",
+   "rest",
+   "flow",
+   "warm"
+  ],
+  "answer": "move"
+ },
+ {
+  "id": "foshou:apply",
+  "options": [
+   "danshen",
+   "gancao",
+   "foshou",
+   "lianzi"
+  ],
+  "answer": "foshou"
+ },
+ {
+  "id": "foshou:caution",
+  "options": [
+   "sharen",
+   "foshou",
+   "baishao",
+   "zisuye"
+  ],
+  "answer": "foshou"
+ },
+ {
+  "id": "sharen:recognize",
+  "options": [
+   "fuling",
+   "lianzi",
+   "sharen",
+   "gaoliangjiang"
+  ],
+  "answer": "sharen"
+ },
+ {
+  "id": "sharen:category",
+  "options": [
+   "rest",
+   "move",
+   "damp",
+   "wind"
+  ],
+  "answer": "move"
+ },
+ {
+  "id": "sharen:apply",
+  "options": [
+   "chuanxiong",
+   "bohe",
+   "dihuang",
+   "sharen"
+  ],
+  "answer": "sharen"
+ },
+ {
+  "id": "sharen:caution",
+  "options": [
+   "shouwuteng",
+   "zhebeimu",
+   "sharen",
+   "gancao"
+  ],
+  "answer": "sharen"
+ },
+ {
+  "id": "zisuye:recognize",
+  "options": [
+   "gancao",
+   "zisuye",
+   "lianzi",
+   "jinyinhua"
+  ],
+  "answer": "zisuye"
+ },
+ {
+  "id": "zisuye:category",
+  "options": [
+   "wind",
+   "astringent",
+   "rest",
+   "warm"
+  ],
+  "answer": "wind"
+ },
+ {
+  "id": "zisuye:apply",
+  "options": [
+   "zisuye",
+   "yiyiren",
+   "zhebeimu",
+   "lianzi"
+  ],
+  "answer": "zisuye"
+ },
+ {
+  "id": "zisuye:caution",
+  "options": [
+   "baizhu",
+   "gaoliangjiang",
+   "chenpi",
+   "zisuye"
+  ],
+  "answer": "zisuye"
+ },
+ {
+  "id": "guizhi:recognize",
+  "options": [
+   "shouwuteng",
+   "gancao",
+   "danggui",
+   "guizhi"
+  ],
+  "answer": "guizhi"
+ },
+ {
+  "id": "guizhi:category",
+  "options": [
+   "wind",
+   "food",
+   "warm",
+   "qi"
+  ],
+  "answer": "wind"
+ },
+ {
+  "id": "guizhi:apply",
+  "options": [
+   "baizhu",
+   "maidong",
+   "guizhi",
+   "bohe"
+  ],
+  "answer": "guizhi"
+ },
+ {
+  "id": "guizhi:caution",
+  "options": [
+   "maiya",
+   "maidong",
+   "chenpi",
+   "guizhi"
+  ],
+  "answer": "guizhi"
+ },
+ {
+  "id": "jinyinhua:recognize",
+  "options": [
+   "jiegeng",
+   "jinyinhua",
+   "chenpi",
+   "yiyiren"
+  ],
+  "answer": "jinyinhua"
+ },
+ {
+  "id": "jinyinhua:category",
+  "options": [
+   "flow",
+   "food",
+   "astringent",
+   "heat"
+  ],
+  "answer": "heat"
+ },
+ {
+  "id": "jinyinhua:apply",
+  "options": [
+   "chuanxiong",
+   "jinyinhua",
+   "chenpi",
+   "suanzaoren"
+  ],
+  "answer": "jinyinhua"
+ },
+ {
+  "id": "jinyinhua:caution",
+  "options": [
+   "fuling",
+   "chenpi",
+   "shanzha",
+   "jinyinhua"
+  ],
+  "answer": "jinyinhua"
+ },
+ {
+  "id": "juhua:recognize",
+  "options": [
+   "jiegeng",
+   "guizhi",
+   "fuling",
+   "juhua"
+  ],
+  "answer": "juhua"
+ },
+ {
+  "id": "juhua:category",
+  "options": [
+   "astringent",
+   "warm",
+   "heat",
+   "qi"
+  ],
+  "answer": "heat"
+ },
+ {
+  "id": "juhua:apply",
+  "options": [
+   "juhua",
+   "yiyiren",
+   "baizhu",
+   "baishao"
+  ],
+  "answer": "juhua"
+ },
+ {
+  "id": "juhua:caution",
+  "options": [
+   "suanzaoren",
+   "juhua",
+   "qianshi",
+   "baiziren"
+  ],
+  "answer": "juhua"
+ },
+ {
+  "id": "lugen:recognize",
+  "options": [
+   "suanzaoren",
+   "gancao",
+   "lugen",
+   "baiziren"
+  ],
+  "answer": "lugen"
+ },
+ {
+  "id": "lugen:category",
+  "options": [
+   "phlegm",
+   "blood",
+   "heat",
+   "flow"
+  ],
+  "answer": "heat"
+ },
+ {
+  "id": "lugen:apply",
+  "options": [
+   "lugen",
+   "dangshen",
+   "qianshi",
+   "yimucao"
+  ],
+  "answer": "lugen"
+ },
+ {
+  "id": "lugen:caution",
+  "options": [
+   "zhebeimu",
+   "lugen",
+   "huangqi",
+   "jinyinhua"
+  ],
+  "answer": "lugen"
+ },
+ {
+  "id": "fuling:recognize",
+  "options": [
+   "gancao",
+   "baiziren",
+   "fuling",
+   "jinyinhua"
+  ],
+  "answer": "fuling"
+ },
+ {
+  "id": "fuling:category",
+  "options": [
+   "rest",
+   "damp",
+   "warm",
+   "astringent"
+  ],
+  "answer": "damp"
+ },
+ {
+  "id": "fuling:apply",
+  "options": [
+   "fuling",
+   "juhua",
+   "jineijin",
+   "gancao"
+  ],
+  "answer": "fuling"
+ },
+ {
+  "id": "fuling:caution",
+  "options": [
+   "gaoliangjiang",
+   "fuling",
+   "suanzaoren",
+   "chenpi"
+  ],
+  "answer": "fuling"
+ },
+ {
+  "id": "yiyiren:recognize",
+  "options": [
+   "yiyiren",
+   "baishao",
+   "ganjiang",
+   "maiya"
+  ],
+  "answer": "yiyiren"
+ },
+ {
+  "id": "yiyiren:category",
+  "options": [
+   "rest",
+   "damp",
+   "move",
+   "wind"
+  ],
+  "answer": "damp"
+ },
+ {
+  "id": "yiyiren:apply",
+  "options": [
+   "guizhi",
+   "yiyiren",
+   "bohe",
+   "lianzi"
+  ],
+  "answer": "yiyiren"
+ },
+ {
+  "id": "yiyiren:caution",
+  "options": [
+   "gaoliangjiang",
+   "ziwan",
+   "sharen",
+   "yiyiren"
+  ],
+  "answer": "yiyiren"
+ },
+ {
+  "id": "zexie:recognize",
+  "options": [
+   "fuling",
+   "zexie",
+   "bohe",
+   "gaoliangjiang"
+  ],
+  "answer": "zexie"
+ },
+ {
+  "id": "zexie:category",
+  "options": [
+   "damp",
+   "move",
+   "qi",
+   "phlegm"
+  ],
+  "answer": "damp"
+ },
+ {
+  "id": "zexie:apply",
+  "options": [
+   "juhua",
+   "zexie",
+   "chuanxiong",
+   "fuling"
+  ],
+  "answer": "zexie"
+ },
+ {
+  "id": "zexie:caution",
+  "options": [
+   "bohe",
+   "zexie",
+   "wuweizi",
+   "ganjiang"
+  ],
+  "answer": "zexie"
+ },
+ {
+  "id": "jiegeng:recognize",
+  "options": [
+   "maidong",
+   "jiegeng",
+   "lugen",
+   "guizhi"
+  ],
+  "answer": "jiegeng"
+ },
+ {
+  "id": "jiegeng:category",
+  "options": [
+   "phlegm",
+   "rest",
+   "heat",
+   "warm"
+  ],
+  "answer": "phlegm"
+ },
+ {
+  "id": "jiegeng:apply",
+  "options": [
+   "jiegeng",
+   "yimucao",
+   "shouwuteng",
+   "baishao"
+  ],
+  "answer": "jiegeng"
+ },
+ {
+  "id": "jiegeng:caution",
+  "options": [
+   "zisuye",
+   "jiegeng",
+   "lugen",
+   "zhebeimu"
+  ],
+  "answer": "jiegeng"
+ },
+ {
+  "id": "zhebeimu:recognize",
+  "options": [
+   "guizhi",
+   "chuanxiong",
+   "danggui",
+   "zhebeimu"
+  ],
+  "answer": "zhebeimu"
+ },
+ {
+  "id": "zhebeimu:category",
+  "options": [
+   "astringent",
+   "phlegm",
+   "heat",
+   "damp"
+  ],
+  "answer": "phlegm"
+ },
+ {
+  "id": "zhebeimu:apply",
+  "options": [
+   "zhebeimu",
+   "dihuang",
+   "maidong",
+   "qianshi"
+  ],
+  "answer": "zhebeimu"
+ },
+ {
+  "id": "zhebeimu:caution",
+  "options": [
+   "ziwan",
+   "yimucao",
+   "zhebeimu",
+   "biandou"
+  ],
+  "answer": "zhebeimu"
+ },
+ {
+  "id": "ziwan:recognize",
+  "options": [
+   "bohe",
+   "lianzi",
+   "jineijin",
+   "ziwan"
+  ],
+  "answer": "ziwan"
+ },
+ {
+  "id": "ziwan:category",
+  "options": [
+   "food",
+   "damp",
+   "phlegm",
+   "astringent"
+  ],
+  "answer": "phlegm"
+ },
+ {
+  "id": "ziwan:apply",
+  "options": [
+   "chenpi",
+   "ziwan",
+   "lianzi",
+   "zisuye"
+  ],
+  "answer": "ziwan"
+ },
+ {
+  "id": "ziwan:caution",
+  "options": [
+   "ziwan",
+   "chuanxiong",
+   "jineijin",
+   "jinyinhua"
+  ],
+  "answer": "ziwan"
+ },
+ {
+  "id": "baiziren:recognize",
+  "options": [
+   "jineijin",
+   "baiziren",
+   "bohe",
+   "shouwuteng"
+  ],
+  "answer": "baiziren"
+ },
+ {
+  "id": "baiziren:category",
+  "options": [
+   "qi",
+   "rest",
+   "flow",
+   "phlegm"
+  ],
+  "answer": "rest"
+ },
+ {
+  "id": "baiziren:apply",
+  "options": [
+   "jiegeng",
+   "baiziren",
+   "danshen",
+   "ganjiang"
+  ],
+  "answer": "baiziren"
+ },
+ {
+  "id": "baiziren:caution",
+  "options": [
+   "danshen",
+   "baiziren",
+   "fuling",
+   "rougui"
+  ],
+  "answer": "baiziren"
+ },
+ {
+  "id": "shouwuteng:recognize",
+  "options": [
+   "zhebeimu",
+   "shouwuteng",
+   "zisuye",
+   "chuanxiong"
+  ],
+  "answer": "shouwuteng"
+ },
+ {
+  "id": "shouwuteng:category",
+  "options": [
+   "warm",
+   "rest",
+   "move",
+   "qi"
+  ],
+  "answer": "rest"
+ },
+ {
+  "id": "shouwuteng:apply",
+  "options": [
+   "yiyiren",
+   "danggui",
+   "shouwuteng",
+   "yimucao"
+  ],
+  "answer": "shouwuteng"
+ },
+ {
+  "id": "shouwuteng:caution",
+  "options": [
+   "shouwuteng",
+   "yiyiren",
+   "lianzi",
+   "chenpi"
+  ],
+  "answer": "shouwuteng"
+ },
+ {
+  "id": "danshen:recognize",
+  "options": [
+   "bohe",
+   "danshen",
+   "baizhu",
+   "maiya"
+  ],
+  "answer": "danshen"
+ },
+ {
+  "id": "danshen:category",
+  "options": [
+   "warm",
+   "astringent",
+   "flow",
+   "blood"
+  ],
+  "answer": "flow"
+ },
+ {
+  "id": "danshen:apply",
+  "options": [
+   "gaoliangjiang",
+   "danshen",
+   "qianshi",
+   "baishao"
+  ],
+  "answer": "danshen"
+ },
+ {
+  "id": "danshen:caution",
+  "options": [
+   "jinyinhua",
+   "danshen",
+   "rougui",
+   "zexie"
+  ],
+  "answer": "danshen"
+ },
+ {
+  "id": "chuanxiong:recognize",
+  "options": [
+   "jinyinhua",
+   "zisuye",
+   "suanzaoren",
+   "chuanxiong"
+  ],
+  "answer": "chuanxiong"
+ },
+ {
+  "id": "chuanxiong:category",
+  "options": [
+   "astringent",
+   "flow",
+   "food",
+   "phlegm"
+  ],
+  "answer": "flow"
+ },
+ {
+  "id": "chuanxiong:apply",
+  "options": [
+   "guizhi",
+   "ganjiang",
+   "yiyiren",
+   "chuanxiong"
+  ],
+  "answer": "chuanxiong"
+ },
+ {
+  "id": "chuanxiong:caution",
+  "options": [
+   "chuanxiong",
+   "wuweizi",
+   "baiziren",
+   "chenpi"
+  ],
+  "answer": "chuanxiong"
+ },
+ {
+  "id": "yimucao:recognize",
+  "options": [
+   "danggui",
+   "yimucao",
+   "zisuye",
+   "yiyiren"
+  ],
+  "answer": "yimucao"
+ },
+ {
+  "id": "yimucao:category",
+  "options": [
+   "phlegm",
+   "food",
+   "flow",
+   "warm"
+  ],
+  "answer": "flow"
+ },
+ {
+  "id": "yimucao:apply",
+  "options": [
+   "yimucao",
+   "foshou",
+   "rougui",
+   "baizhu"
+  ],
+  "answer": "yimucao"
+ },
+ {
+  "id": "yimucao:caution",
+  "options": [
+   "danshen",
+   "yimucao",
+   "dangshen",
+   "gancao"
+  ],
+  "answer": "yimucao"
+ },
+ {
+  "id": "ganjiang:recognize",
+  "options": [
+   "zhebeimu",
+   "shouwuteng",
+   "ganjiang",
+   "dangshen"
+  ],
+  "answer": "ganjiang"
+ },
+ {
+  "id": "ganjiang:category",
+  "options": [
+   "astringent",
+   "warm",
+   "damp",
+   "rest"
+  ],
+  "answer": "warm"
+ },
+ {
+  "id": "ganjiang:apply",
+  "options": [
+   "bohe",
+   "jineijin",
+   "qianshi",
+   "ganjiang"
+  ],
+  "answer": "ganjiang"
+ },
+ {
+  "id": "ganjiang:caution",
+  "options": [
+   "huangqi",
+   "ganjiang",
+   "yimucao",
+   "dihuang"
+  ],
+  "answer": "ganjiang"
+ },
+ {
+  "id": "rougui:recognize",
+  "options": [
+   "rougui",
+   "sharen",
+   "jiegeng",
+   "juhua"
+  ],
+  "answer": "rougui"
+ },
+ {
+  "id": "rougui:category",
+  "options": [
+   "warm",
+   "damp",
+   "flow",
+   "blood"
+  ],
+  "answer": "warm"
+ },
+ {
+  "id": "rougui:apply",
+  "options": [
+   "gaoliangjiang",
+   "rougui",
+   "baizhu",
+   "ziwan"
+  ],
+  "answer": "rougui"
+ },
+ {
+  "id": "rougui:caution",
+  "options": [
+   "sharen",
+   "rougui",
+   "lianzi",
+   "ziwan"
+  ],
+  "answer": "rougui"
+ },
+ {
+  "id": "gaoliangjiang:recognize",
+  "options": [
+   "gaoliangjiang",
+   "yiyiren",
+   "maidong",
+   "sharen"
+  ],
+  "answer": "gaoliangjiang"
+ },
+ {
+  "id": "gaoliangjiang:category",
+  "options": [
+   "blood",
+   "qi",
+   "phlegm",
+   "warm"
+  ],
+  "answer": "warm"
+ },
+ {
+  "id": "gaoliangjiang:apply",
+  "options": [
+   "foshou",
+   "gaoliangjiang",
+   "wuweizi",
+   "baishao"
+  ],
+  "answer": "gaoliangjiang"
+ },
+ {
+  "id": "gaoliangjiang:caution",
+  "options": [
+   "guizhi",
+   "dihuang",
+   "foshou",
+   "gaoliangjiang"
+  ],
+  "answer": "gaoliangjiang"
+ },
+ {
+  "id": "wuweizi:recognize",
+  "options": [
+   "zexie",
+   "jiegeng",
+   "gancao",
+   "wuweizi"
+  ],
+  "answer": "wuweizi"
+ },
+ {
+  "id": "wuweizi:category",
+  "options": [
+   "rest",
+   "astringent",
+   "move",
+   "warm"
+  ],
+  "answer": "astringent"
+ },
+ {
+  "id": "wuweizi:apply",
+  "options": [
+   "zexie",
+   "shouwuteng",
+   "wuweizi",
+   "jinyinhua"
+  ],
+  "answer": "wuweizi"
+ },
+ {
+  "id": "wuweizi:caution",
+  "options": [
+   "wuweizi",
+   "yiyiren",
+   "huangqi",
+   "biandou"
+  ],
+  "answer": "wuweizi"
+ },
+ {
+  "id": "lianzi:recognize",
+  "options": [
+   "baizhu",
+   "lianzi",
+   "zisuye",
+   "bohe"
+  ],
+  "answer": "lianzi"
+ },
+ {
+  "id": "lianzi:category",
+  "options": [
+   "warm",
+   "astringent",
+   "food",
+   "wind"
+  ],
+  "answer": "astringent"
+ },
+ {
+  "id": "lianzi:apply",
+  "options": [
+   "baizhu",
+   "bohe",
+   "lianzi",
+   "dangshen"
+  ],
+  "answer": "lianzi"
+ },
+ {
+  "id": "lianzi:caution",
+  "options": [
+   "sharen",
+   "lianzi",
+   "dangshen",
+   "baizhu"
+  ],
+  "answer": "lianzi"
+ },
+ {
+  "id": "qianshi:recognize",
+  "options": [
+   "qianshi",
+   "chenpi",
+   "chuanxiong",
+   "shouwuteng"
+  ],
+  "answer": "qianshi"
+ },
+ {
+  "id": "qianshi:category",
+  "options": [
+   "warm",
+   "damp",
+   "astringent",
+   "wind"
+  ],
+  "answer": "astringent"
+ },
+ {
+  "id": "qianshi:apply",
+  "options": [
+   "fuling",
+   "qianshi",
+   "bohe",
+   "zhebeimu"
+  ],
+  "answer": "qianshi"
+ },
+ {
+  "id": "qianshi:caution",
+  "options": [
+   "yiyiren",
+   "zexie",
+   "qianshi",
+   "dihuang"
+  ],
+  "answer": "qianshi"
+ }
+]

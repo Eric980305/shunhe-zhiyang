@@ -1,0 +1,59 @@
+{
+  "fonts": [
+    {
+      "component": "mobile/components/AppIcon.vue",
+      "target": "assets/ui/uniicons.ttf",
+      "file": "app-icons-mini.ttf",
+      "bytes": 5340,
+      "sha256": "c87f4f859756a560370ecac3c752a3d3249945838153b1e1717545f016c9ef0e",
+      "codePoints": [
+        58927,
+        58928,
+        58937,
+        58958,
+        58963,
+        58964,
+        58973,
+        58978,
+        58983,
+        58988,
+        59001,
+        59007,
+        59020,
+        59027,
+        59033,
+        59040,
+        59042,
+        59044,
+        59046,
+        59047,
+        59066
+      ]
+    },
+    {
+      "component": "mobile/pages/herb-garden/GardenActionIcon.vue",
+      "target": "pages/herb-garden/assets/uniicons.ttf",
+      "file": "garden-icons-mini.ttf",
+      "bytes": 2516,
+      "sha256": "4908201ec9dd8b41ca586a4067ffa0396c262dc0cf078b2487d9a85abcfda549",
+      "codePoints": [
+        58945,
+        58961,
+        58972,
+        58988,
+        59007,
+        59021,
+        59044,
+        59059,
+        59065,
+        59066,
+        59071
+      ]
+    }
+  ],
+  "originalSha256": "32e978a546182be7be788ebf4dbce57b8cc8b6f4d9da0c9d3a46a5e030bc1efc",
+  "originalBytes": 35824,
+  "outlinesHintsAndMetricsIdentical": true,
+  "fontFormat": "TrueType",
+  "scope": "WeChat build staging only"
+}

@@ -1,0 +1,17 @@
+{
+  "revision": 2,
+  "capability": "cultivated-herbs-and-other-materials-v2",
+  "aliases": {
+    "mint_leaf": "bohe",
+    "chrysanthemum": "juhua",
+    "hawthorn_slice": "shanzha",
+    "astragalus_slice": "huangqi",
+    "raw_jineijin": "jineijin",
+    "source_haipiaoxiao": "prepared_haipiaoxiao",
+    "source_wulingzhi": "prepared_wulingzhi",
+    "source_huashi": "prepared_huashi",
+    "source_quanxie": "prepared_quanxie",
+    "source_haima": "prepared_haima",
+    "source_lubian": "prepared_lubian"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "shunhe-zhiyang",
+  "private": true,
+  "version": "3.0.45",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build:h5": "python3 tools/build.py h5",
+    "build:wechat": "python3 tools/build.py mp-weixin",
+    "build:app": "python3 tools/build.py app-plus",
+    "build": "python3 tools/build.py all",
+    "backend": "python3 tools/run-backend.py"
+  }
+}

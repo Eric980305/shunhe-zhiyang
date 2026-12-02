@@ -1,0 +1,119 @@
+{
+  "scene": {
+    "file": "garden.jpg",
+    "filename": "garden-32d6a0c4d016ea89aef50cf76c2b3eaef26f791d9b21dfa6e7339a0c9ba1bd9e.jpg",
+    "sha256": "32d6a0c4d016ea89aef50cf76c2b3eaef26f791d9b21dfa6e7339a0c9ba1bd9e",
+    "bytes": 521801,
+    "width": 1024,
+    "height": 1536,
+    "type": "jpeg"
+  },
+  "sprites": {
+    "file": "sprites.png",
+    "filename": "sprites-dd6510ac7750451503075bcbf65678068bad40b107bb9eb38a72fede732ec516.png",
+    "sha256": "dd6510ac7750451503075bcbf65678068bad40b107bb9eb38a72fede732ec516",
+    "bytes": 840666,
+    "width": 768,
+    "height": 768,
+    "type": "png"
+  },
+  "world": {
+    "file": "world.jpg",
+    "filename": "world-f8348a1b262cabbb82dee5286f1a74d5ee50fc829c6c0bb11024c3cf642f9983.jpg",
+    "sha256": "f8348a1b262cabbb82dee5286f1a74d5ee50fc829c6c0bb11024c3cf642f9983",
+    "bytes": 980578,
+    "width": 1024,
+    "height": 1536,
+    "type": "jpeg"
+  },
+  "icons": {
+    "file": "icons.png",
+    "filename": "icons-ddfe2db45679c256c7fdd1e59a5025eb9953fa13bc8f1025807eebeb79fba4cf.png",
+    "sha256": "ddfe2db45679c256c7fdd1e59a5025eb9953fa13bc8f1025807eebeb79fba4cf",
+    "bytes": 692860,
+    "width": 768,
+    "height": 768,
+    "type": "png"
+  },
+  "ground": {
+    "file": "ground.jpg",
+    "filename": "ground-2375cf79864cc449f17e959da36ed413e95683506a70ac421536f5d7e471cb41.jpg",
+    "sha256": "2375cf79864cc449f17e959da36ed413e95683506a70ac421536f5d7e471cb41",
+    "bytes": 121701,
+    "width": 768,
+    "height": 384,
+    "type": "jpeg"
+  },
+  "pharmacyPanels": {
+    "file": "pharmacy-panels.png",
+    "filename": "pharmacy-panels-2b834948cf117baa4796a18fd1c09022407f73a6c4b77c24026e2362289f1e80.png",
+    "sha256": "2b834948cf117baa4796a18fd1c09022407f73a6c4b77c24026e2362289f1e80",
+    "bytes": 1808966,
+    "width": 1536,
+    "height": 1024,
+    "type": "png"
+  },
+  "pharmacyControls": {
+    "file": "pharmacy-controls.png",
+    "filename": "pharmacy-controls-a86f32e9727cf1308e8826853bb1cf83a829b1f56929819aac02fb63ba957e58.png",
+    "sha256": "a86f32e9727cf1308e8826853bb1cf83a829b1f56929819aac02fb63ba957e58",
+    "bytes": 1082646,
+    "width": 1254,
+    "height": 1254,
+    "type": "png"
+  },
+  "materials": {
+    "file": "building-materials.png",
+    "filename": "building-materials-46d3527ba01bd1a0ab2001897c1826a78bc8aee4f620b5755c8ea55c7fcf4462.png",
+    "sha256": "46d3527ba01bd1a0ab2001897c1826a78bc8aee4f620b5755c8ea55c7fcf4462",
+    "bytes": 1988570,
+    "width": 1254,
+    "height": 1254,
+    "type": "png"
+  },
+  "tiers": {
+    "file": "garden-tiers.png",
+    "filename": "garden-tiers-bc3a5d2d8718b0345e7daa23f3181fd5c751c2f65fdcc129d92a161403560587.png",
+    "sha256": "bc3a5d2d8718b0345e7daa23f3181fd5c751c2f65fdcc129d92a161403560587",
+    "bytes": 3079433,
+    "width": 1536,
+    "height": 1024,
+    "type": "png"
+  },
+  "visitors": {
+    "file": "clinic-visitors.png",
+    "filename": "clinic-visitors-0939453e0424098a4dcc3be36ace054cbb431e45a5791f91ba8092da8efad053.png",
+    "sha256": "0939453e0424098a4dcc3be36ace054cbb431e45a5791f91ba8092da8efad053",
+    "bytes": 3346962,
+    "type": "png",
+    "width": 1254,
+    "height": 1254
+  },
+  "decorationsFront": {
+    "file": "decorations-front-v2.png",
+    "filename": "decorations-front-641c92e83c30e06c83e1aac864eb52f6d2bf36ead9971408fd42fa3a41dbb57b.png",
+    "sha256": "641c92e83c30e06c83e1aac864eb52f6d2bf36ead9971408fd42fa3a41dbb57b",
+    "bytes": 1597433,
+    "type": "png",
+    "width": 1448,
+    "height": 1086
+  },
+  "decorationsBack": {
+    "file": "decorations-back-v2.png",
+    "filename": "decorations-back-ceb77a04f333986814adc61427279e26327142157ed215df94d6d3e10d395d2c.png",
+    "sha256": "ceb77a04f333986814adc61427279e26327142157ed215df94d6d3e10d395d2c",
+    "bytes": 1769059,
+    "type": "png",
+    "width": 1448,
+    "height": 1086
+  },
+  "peachBlossom": {
+    "file": "peach-blossom.png",
+    "filename": "peach-blossom-968fa5d14994c079b4d61e11a612280f02fda18a71f2dc682cdacf4bd56a785e.png",
+    "sha256": "968fa5d14994c079b4d61e11a612280f02fda18a71f2dc682cdacf4bd56a785e",
+    "bytes": 902859,
+    "type": "png",
+    "width": 1254,
+    "height": 1254
+  }
+}

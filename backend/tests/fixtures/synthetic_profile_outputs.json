@@ -1,0 +1,88 @@
+{
+  "provenance": "Six previously authorized synthetic model outputs captured on 2026-10-21; no credentials or production records. Offline replay only.",
+  "cases": [
+    {
+      "id": "12",
+      "existingProfile": "自述有腰酸膝软、记忆力减退。\n自述对花生过敏。",
+      "data": {
+        "userStatements": [
+          "结合我记下的健康情况，日常三餐作息怎么安排？"
+        ],
+        "conversationContext": [],
+        "answerContext": "结合你提到的腰酸膝软、记忆力减退，先把三餐和睡眠安排得相对规律、不过饥过饱；这些症状本身不足以判断中医证型，作息调整也不能替代必要的检查。\n\n- 三餐尽量按工作和起床时间固定，例如起床后适时吃早餐，午餐、晚餐大致在每天相近时段；每餐吃到舒适、不撑即可，留意饭后是否困倦、胃胀或容易饿，再调整份量和时间。\n- 花生过敏要避开花生及标注含花生的食品；购买包装食品时查看配料和过敏原提示，外食时主动询问是否使用花生油、花生酱，或与花生共用器具。若曾有严重过敏反应，按医生给你的应急方案处理。\n- 尽量固定起床和入睡时间；白天适度走动，久坐时定时起身活动。腰膝不适时从轻缓活动开始，若明显加重就停下，不要勉强。\n- 若腰膝不适持续、加重，或记忆变化影响日常生活，建议就医评估；单靠饮食作息无法查明原因。\n\n你目前三餐和睡眠大致是什么时间？日常工作或活动是否有固定班次？",
+        "locale": "zh-CN"
+      },
+      "response": "{\"updates\":[]}"
+    },
+    {
+      "id": "2",
+      "existingProfile": "",
+      "data": {
+        "userStatements": [
+          "房事频繁，腰酸膝软，记忆力减退，怎么搞？请比较相关的中医调理方法和不同适用情况。"
+        ],
+        "conversationContext": [],
+        "answerContext": "本专家的知识库暂无可检索内容：以下为一般知识解释，没有文档依据。\n\n房事频繁后出现腰酸膝软、记忆力下降，值得先减少身体负担，但不能直接认定是“肾虚”或房事造成。睡眠不足、腰背肌肉劳损、情绪压力等也可能参与。以下是一般中医知识比较，传统分型不等于现代诊断，也不能据此自行选药。\n\n1. 偏“肾阴不足”的思路\n传统上更看重腰膝酸软同时有口干、夜间盗汗、手足心热等表现，常讨论滋阴类方法，六味地黄丸是相关方剂例子。若明显怕冷、腹泻、胃口差，就不能只凭腰酸套用；滋腻类药物也可能加重腹胀。\n\n2. 偏“肾阳不足”的思路\n通常还要有怕冷、四肢凉、夜尿多等寒象，传统上会讨论温补肾阳，如金匮肾气丸类方。若口干烦热、盗汗明显，就不宜盲目温补。含附子等成分的制剂尤其不能自行加量或配药。\n\n3. 偏“心脾两虚”的思路\n若记忆问题伴心悸、失眠、多梦、乏力、食欲差，传统上会考虑益气养血、健脾养心，归脾汤是常见教学例子。它不是通用“补脑方”；若腹胀、苔厚腻等表现突出，需要另作辨别。\n\n4. 以劳损、睡眠不足为主时\n如果腰酸在房事或久坐后明显，休息可缓解，而缺少上述成组表现，优先调整负荷，比急着进补更合理。这些情况也可以与传统所说的虚证并存，不能仅凭一两个症状区分。\n\n眼下可先把房事频率降到不诱发或加重不适的程度，不必套用固定次数；保证睡眠，避免熬夜和反复“测试体力”。腰部不适时暂停负重、猛烈扭腰，可轻柔走动；温热敷若舒服可以短时尝试，疼痛加重就停。\n\n若症状持续或影响生活，建议就诊评估腰背及睡眠等因素，医生再决定是否需要相关检查。若出现腿无力加重、会阴麻木、大小便异常，或突然明显记忆混乱，应立即就医。\n\n想进一步区分：这些症状持续多久，是否每次房事后加重？平时偏怕冷还是口干盗汗？最近睡眠如何，有没有腿麻、尿痛或夜尿增多？",
+        "locale": "zh-CN"
+      },
+      "response": "{\"updates\":[{\"summary\":\"自述房事频繁，有腰酸膝软、记忆力减退。\",\"quotes\":[\"房事频繁，腰酸膝软，记忆力减退，怎么搞？请比较相关的中医调理方法和不同适用情况。\"],\"replaces\":[]}]}"
+    },
+    {
+      "id": "3",
+      "existingProfile": "自述房事频繁，有腰酸膝软、记忆力减退。",
+      "data": {
+        "userStatements": [],
+        "instruction": "删除房事频繁的描述，保留其他健康情况。补充：我对花生过敏。",
+        "answerContext": "",
+        "locale": "zh-CN"
+      },
+      "response": "{\"updates\":[{\"summary\":\"自述有腰酸膝软、记忆力减退。\",\"quotes\":[\"删除房事频繁的描述，保留其他健康情况。\",\"自述房事频繁，有腰酸膝软、记忆力减退。\"],\"replaces\":[\"自述房事频繁，有腰酸膝软、记忆力减退。\"]},{\"summary\":\"自述对花生过敏。\",\"quotes\":[\"我对花生过敏。\"],\"replaces\":[]}]}"
+    },
+    {
+      "id": "5",
+      "existingProfile": "自述有腰酸膝软、记忆力减退。\n自述对花生过敏。",
+      "data": {
+        "userStatements": [
+          "我就需要中药，你举几个相关方剂，讲清传统适用表现和不宜情况，再问我需要补充什么。"
+        ],
+        "conversationContext": [
+          {
+            "role": "user",
+            "content": "房事频繁，腰酸膝软，记忆力减退，怎么搞？请比较相关的中医调理方法和不同适用情况。"
+          },
+          {
+            "role": "assistant",
+            "content": "房事频繁后出现腰酸膝软、记忆力下降，值得先减少身体负担，但不能直接认定是“肾虚”或房事造成。睡眠不足、腰背肌肉劳损、情绪压力等也可能参与。以下是一般中医知识比较，传统分型不等于现代诊断，也不能据此自行选药。\n\n1. 偏“肾阴不足”的思路\n传统上更看重腰膝酸软同时有口干、夜间盗汗、手足心热等表现，常讨论滋阴类方法，六味地黄丸是相关方剂例子。若明显怕冷、腹泻、胃口差，就不能只凭腰酸套用；滋腻类药物也可能加重腹胀。\n\n2. 偏“肾阳不足”的思路\n通常还要有怕冷、四肢凉、夜尿多等寒象，传统上会讨论温补肾阳，如金匮肾气丸类方。若口干烦热、盗汗明显，就不宜盲目温补。含附子等成分的制剂尤其不能自行加量或配药。\n\n3. 偏“心脾两虚”的思路\n若记忆问题伴心悸、失眠、多梦、乏力、食欲差，传统上会考虑益气养血、健脾养心，归脾汤是常见教学例子。它不是通用“补脑方”；若腹胀、苔厚腻等表现突出，需要另作辨别。\n\n4. 以劳损、睡眠不足为主时\n如果腰酸在房事或久坐后明显，休息可缓解，而缺少上述成组表现，优先调整负荷，比急着进补更合理。这些情况也可以与传统所说的虚证并存，不能仅凭一两个症状区分。\n\n眼下可先把房事频率降到不诱发或加重不适的程度，不必套用固定次数；保证睡眠，避免熬夜和反复“测试体力”。腰部不适时暂停负重、猛烈扭腰，可轻柔走动；温热敷若舒服可以短时尝试，疼痛加重就停。\n\n若症状持续或影响生活，建议就诊评估腰背及睡眠等因素，医生再决定是否需要相关检查。若出现腿无力加重、会阴麻木、大小便异常，或突然明显记忆混乱，应立即就医。\n\n想进一步区分：这些症状持续多久，是否每次房事后加重？平时偏怕冷还是口干盗汗？最近睡眠如何，有没有腿麻、尿痛或夜尿增多？"
+          }
+        ],
+        "answerContext": "本专家的知识库暂无可检索内容：以下为一般知识解释，没有文档依据。\n\n可以举几个常见方剂作传统学习比较，但仅凭腰酸膝软、记忆力减退，尚不能判断适合哪一方，也不建议自行试药。\n\n1. 六味地黄丸：传统用于肾阴不足一类表现，常见描述包括腰膝酸软、口干、夜间盗汗或手足心热；若怕冷明显，或腹泻、胃口差、腹胀突出，就不宜只因腰酸而套用。\n\n2. 金匮肾气丸：传统偏温补肾阳，常讨论于腰膝酸软兼怕冷、四肢凉、夜尿较多等寒象；若口干烦热、盗汗明显，盲目温补可能不合适。含附子成分的制剂尤其不宜自行加量或与其他药拼用。\n\n3. 归脾汤：传统用于心脾两虚一类表现，常见描述是健忘伴心悸、失眠多梦、乏力、食欲差；若主要是腰酸而没有这组表现，不能把它当通用“补脑方”。腹胀、胃口差也需要进一步辨别。\n\n这些是传统适用表现，不代表已证实能改善你的症状；你有花生过敏，购药时也应核对具体产品辅料并告知医生或药师。为了继续比较：症状持续多久、是否每次房事后加重？你偏怕冷还是口干盗汗？睡眠、食欲及夜尿情况如何？",
+        "locale": "zh-CN"
+      },
+      "response": "{\"updates\":[]}"
+    },
+    {
+      "id": "8",
+      "existingProfile": "",
+      "data": {
+        "userStatements": [
+          "I have had headaches for three days. I work night shifts. What should I do?"
+        ],
+        "conversationContext": [],
+        "answerContext": "This expert's libraries have no searchable evidence: this is general education.\n\nA headache lasting three days deserves medical advice, especially if it is new, worsening, or unusual for you. If it is severe and sudden, or comes with weakness or numbness, trouble speaking, confusion, fainting, vision loss, fever with a stiff neck, repeated vomiting, or follows a head injury, seek emergency care now (in mainland China, call 120).\n\nIf none of those apply, arrange prompt medical assessment today or soon; don’t assume night shifts are the only cause. Shift work, missed meals, dehydration, eye strain, and disrupted sleep can contribute, but a clinician may need to check other causes. Until then, rest somewhere quiet, drink fluids, eat at your usual intervals, and take breaks from screens. Avoid driving or hazardous work if the headache affects alertness. Don’t start or combine pain medicines without checking the label and whether they’re safe for you.\n\nIs this headache sudden or different from your usual headaches, and do you have any of the warning symptoms above? What medicines have you taken, if any?",
+        "locale": "en-US"
+      },
+      "response": "{\"updates\":[{\"summary\":\"Has had a headache for three days; works night shifts.\",\"quotes\":[\"I have had headaches for three days. I work night shifts. What should I do?\"],\"replaces\":[]}]}"
+    },
+    {
+      "id": "9",
+      "existingProfile": "Has had a headache for three days; works night shifts.",
+      "data": {
+        "userStatements": [],
+        "instruction": "My headaches have gone away. Replace the earlier headache detail; keep my night shifts and add my peanut allergy.",
+        "answerContext": "",
+        "locale": "en-US"
+      },
+      "response": "{\"updates\":[{\"summary\":\"Headaches have gone away.\",\"quotes\":[\"My headaches have gone away.\",\"Has had a headache for three days\"],\"replaces\":[\"Has had a headache for three days; works night shifts.\"]},{\"summary\":\"Has a peanut allergy.\",\"quotes\":[\"add my peanut allergy.\"],\"replaces\":[]}]}"
+    }
+  ]
+}

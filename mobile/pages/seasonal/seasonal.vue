@@ -1,0 +1,39 @@
+<template>
+ <view class="seasonal-page wellness-page">
+  <view class="seasonal-toolbar"><button class="seasonal-back" @click="back">{{ tr('‹ 回小馆', '‹ Back to hall') }}</button><AppMeta compact /></view>
+  <text class="seasonal-eyebrow">{{ tr('知养小馆 · 顺时食养', 'Herbal hall · seasonal table') }}</text><text class="seasonal-title heritage-title">{{ tr('四季食补', 'Seasonal food') }}</text><text class="seasonal-intro">{{ tr('顺时食养，先把一日三餐吃均衡。', 'Follow the seasons while keeping meals balanced.') }}</text>
+  <view class="season-tabs"><button v-for="item in seasons" :key="item.id" :data-season="item.id" :class="{ selected: item.id === seasonId }" :aria-pressed="item.id === seasonId" @click="selectSeason(item.id)">{{ words(item.name) }}</button></view>
+  <text class="seasonal-calendar">{{ tr('按北半球气象季节提示：', 'Northern Hemisphere month-based seasons: ') + words(season.months) + tr('。可自由切换；实际仍看当地气候。', '. Switch freely and consider local weather.') }}</text>
+  <view class="seasonal-routine"><text class="routine-label">{{ tr('四季起居 · ', 'Traditional seasonal routine · ') + words(season.name) }}</text><text class="routine-title heritage-title">{{ words(season.routine) }}</text><text class="routine-note">{{ words(season.routineNote) }}</text></view>
+  <view class="seasonal-paper"><text class="seasonal-heading heritage-title">{{ words(season.title) }}</text><text class="seasonal-copy" user-select>{{ words(season.context) }}</text><text class="seasonal-label">{{ tr('当季食材', 'Everyday foods') }}</text><text class="seasonal-copy">{{ words(season.foods) }}</text><text class="seasonal-label">{{ tr('家常配餐示例', 'Editorial meal examples') }}</text><view v-for="dish in season.dishes" :key="dish.name.en" class="seasonal-dish"><text class="seasonal-dish-title">{{ words(dish.name) }}</text><text class="seasonal-ingredients">{{ words(dish.ingredients) }}</text><text class="seasonal-copy" user-select>{{ words(dish.steps) }}</text></view></view>
+  <view class="seasonal-boundary"><text class="seasonal-label">{{ tr('这一季要留意', 'Seasonal notes') }}</text><text class="seasonal-copy">{{ words(season.caution) }}</text><text class="seasonal-notice">{{ tr('食材过敏、限糖限盐限水等要求优先。以上是普通食材的配餐例子，不是按体质或疾病开出的食疗处方。', 'Allergies and prescribed sugar, salt or fluid restrictions take priority. These are general meal examples, not condition-specific dietary prescriptions.') }}</text></view>
+  <view class="seasonal-sources"><text class="seasonal-label">{{ tr('资料来源', 'Sources') }}</text><text v-for="source in sources" :key="source.url" class="seasonal-source-title">{{ words(source.title) }}</text><button class="seasonal-copy-source" @click="copySources">{{ tr('复制资料链接', 'Copy source links') }}</button><text v-if="feedback" class="seasonal-feedback" role="status">{{ feedback }}</text></view>
+ </view>
+</template>
+
+<script>
+ import AppMeta from '../../components/AppMeta.vue'
+ import { localeState, tr, syncPlatformLanguage } from '../../common/i18n.js'
+ import { clinicText } from '../../common/clinic-herbs.js'
+ import { SEASONAL_FOOD, SEASONAL_SOURCES, seasonForMonth } from '../../common/seasonal-food.js'
+ export default {
+  components: { AppMeta },
+  data() { return { seasonId: seasonForMonth(new Date().getMonth() + 1), feedback: '', manuallySelected: false } },
+  computed: {
+    locale() { return localeState.current }, seasons() { return SEASONAL_FOOD }, sources() { return SEASONAL_SOURCES }, season() { return SEASONAL_FOOD.find(item => item.id === this.seasonId) || SEASONAL_FOOD[0] } },
+  onShow() { syncPlatformLanguage(); if (!this.manuallySelected) this.seasonId = seasonForMonth(new Date().getMonth() + 1) },
+  methods: {
+   tr, words(value) { return clinicText(value, this.locale) },
+   selectSeason(id) { if (!SEASONAL_FOOD.some(item => item.id === id)) return; this.seasonId = id; this.manuallySelected = true; this.feedback = '' },
+   back() { if (typeof getCurrentPages === 'function' && getCurrentPages().length < 2) { uni.switchTab({ url: '/pages/clinic/clinic' }); return }; uni.navigateBack({ delta: 1, fail: () => uni.switchTab({ url: '/pages/clinic/clinic' }) }) },
+   copySources() { uni.setClipboardData({ data: this.sources.map(source => this.words(source.title) + '\n' + source.url).join('\n\n'), showToast: false, success: () => { this.feedback = tr('资料链接已复制。', 'Source links copied.'); uni.showToast({ title: this.feedback, icon: 'none' }) }, fail: () => { this.feedback = tr('未能复制，请重试。', 'Could not copy. Try again.'); uni.showToast({ title: this.feedback, icon: 'none' }) } }) }
+  }
+ }
+</script>
+
+<style scoped>
+ .seasonal-routine { margin-top: 16px; padding: 16px 18px; border-left: 3px solid #879a72; border-radius: 3px 10px 10px 3px; background: #f1f3e9; }.routine-label { display: block; color: #788268; font-size: 11px; }.routine-title { display: block; margin-top: 5px; color: #465b3e; font-size: 23px; font-weight: 600; }.routine-note { display: block; margin-top: 6px; color: #788268; font-size: 12px; line-height: 1.85; }
+ .seasonal-page { max-width: 760px; margin: 0 auto; padding: 12px 16px 32px; box-sizing: border-box; color: #46372b; font-size: 14px; line-height: 1.8; overflow-wrap: anywhere; }.seasonal-page button { min-height: 44px; margin: 0; font: inherit; border: 0; cursor: pointer; }.seasonal-page button::after { border: 0; }.seasonal-page button:focus-visible { outline: 3px solid #204f3e; outline-offset: 2px; }.seasonal-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; }.seasonal-back { background: none; color: #204f3e; font-size: 13px !important; padding: 6px 0; text-align: left; }.seasonal-eyebrow, .seasonal-intro, .seasonal-calendar { display: block; font-size: 12px; color: #847461; }.seasonal-title { display: block; margin: 6px 0; font-size: 28px; font-weight: 700; line-height: 1.4; }.seasonal-intro { font-size: 13px; }.season-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 12px; }.season-tabs button { padding: 8px 14px; border: 1px solid #dec9a9; border-radius: 10px; background: #fffcf5; color: #754c2e; }.season-tabs .selected { background: #edf4e9; border-color: #507957; color: #507957; }.seasonal-paper { margin-top: 18px; padding: 22px; background: #fff8e7; border: 1px solid #dec9a9; border-radius: 14px; }.seasonal-heading { display: block; margin-bottom: 14px; color: #754c2e; font-size: 20px; font-weight: 700; }.seasonal-copy { display: block; font-size: 15px; line-height: 1.95; -webkit-user-select: text; user-select: text; }.seasonal-label { display: block; margin: 20px 0 8px; color: #754c2e; font-size: 14px; font-weight: 600; }.seasonal-dish { margin-top: 14px; padding-top: 14px; border-top: 1px solid #ddcbaa; }.seasonal-dish-title { display: block; font-size: 15px; font-weight: 600; color: #754c2e; }.seasonal-ingredients { display: block; margin: 5px 0 10px; color: #847461; font-size: 12px; }.seasonal-boundary { margin-top: 18px; }.seasonal-notice { display: block; margin-top: 12px; padding-top: 12px; border-top: 1px solid #e7ded0; font-size: 12px; color: #847461; }.seasonal-sources { margin-top: 18px; padding: 0 18px 12px; border: 1px solid #e1d6c5; border-radius: 12px; background: #fffcf5; }.seasonal-source-title { display: block; color: #847461; font-size: 12px; margin: 4px 0; }.seasonal-copy-source { display: block; width: 100%; padding: 6px 0; text-align: left; color: #204f3e; background: none; font-size: 12px !important; }.seasonal-feedback { display: block; color: #507957; font-size: 12px; }
+ @media (max-width: 350px) { .seasonal-page { padding: 10px 12px 28px; }.seasonal-paper { padding: 18px; }.seasonal-title { font-size: 25px; }.season-tabs { gap: 6px; }.season-tabs button { padding: 8px 10px; font-size: 13px; } }
+ @media (min-width: 680px) { .seasonal-page { padding-top: 20px; }.seasonal-paper { padding: 30px; }.seasonal-copy { font-size: 16px; } }
+</style>

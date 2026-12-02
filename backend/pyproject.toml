@@ -1,0 +1,56 @@
+[project]
+name = "wellness-backend"
+version = "0.1.0"
+description = "Backend API for the Yihe Zhiyang wellness app"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "uvicorn[standard]>=0.34,<1",
+    "httpx>=0.28,<1",
+    "openai>=1.100,<3",
+    "qdrant-client>=1.15,<1.17",
+    "python-docx>=1.2,<2",
+    "pypdf[crypto]>=5,<7",
+    "python-multipart>=0.0.20,<1",
+    "python-dotenv>=1,<2",
+    "pillow>=12,<13",
+    "lunar-python==1.4.8",
+]
+
+[project.optional-dependencies]
+dev = [
+    "httpx>=0.28,<1",
+    "pytest>=8.3,<9",
+    "ruff>=0.11,<1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/wellness_backend"]
+
+# Ship the same framework source used in development, without a sibling checkout
+# dependency on deployment hosts or a second implementation in the web layer.
+[tool.hatch.build.targets.wheel.force-include]
+"../packages/hello_agents_framework" = "hello_agents_framework"
+"admin-console/web" = "wellness_backend/admin"
+
+[tool.hatch.build]
+dev-mode-dirs = ["src", "../packages"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "admin-console/tests"]
+markers = ["live_ai: explicit real provider integration with disposable data"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["fastapi.Depends", "fastapi.File"]
